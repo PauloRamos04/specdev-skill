@@ -1,0 +1,14 @@
+{
+  "name": "specdev-skill",
+  "version": "1.0.0",
+  "description": "Spec-Driven Development skill for Claude Code",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "validate:example": "node skills/specdev/scripts/spec-validator.js skills/specdev/examples/sample-output.md"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}

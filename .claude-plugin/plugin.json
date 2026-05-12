@@ -1,0 +1,12 @@
+{
+  "name": "specdev",
+  "description": "Spec-Driven Development skill for Claude Code — guides context collection and structured technical specification generation before implementation begins.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Paulo Fernandes Ramos"
+  },
+  "homepage": "https://github.com/PauloRamos04/specdev-skill",
+  "repository": "https://github.com/PauloRamos04/specdev-skill",
+  "license": "MIT",
+  "keywords": ["spec", "specification", "planning", "spec-driven-development", "tcc"]
+}
